@@ -15,3 +15,8 @@ android/local.properties
 *.freezed.dart
 /coverage/
 node_modules/
+*.log
+hs_err_pid*
+replay_pid*
+.flutter-plugins
+.flutter-plugins-dependencies
